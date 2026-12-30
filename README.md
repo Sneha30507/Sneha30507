@@ -210,21 +210,5 @@ A personal website showcasing technical skills, featured projects, and developme
 
 ### 💜 Code. Create. Learn. Grow.
 
-*Building my skills one project at a time.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0618,50:6D28D9,100:A855F7&height=100&section=footer" width="100%"/>
-
-</div>
-
-## 💚 GitHub Contribution Calendar
-
-
-
-<div align="center">
-
-<img src="https://gitcolors.vercel.app/api/svg?username=Sneha30507&preset=github&theme=dark&emptyColor=filled" alt="GitHub Contribution Calendar" width="100%"/>
-
-*Every contribution counts! 💚*
-
-</div>
 
