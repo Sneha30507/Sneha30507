@@ -89,10 +89,6 @@ A Computer Science student passionate about software development and creating us
 ### 🧠 01. Rewind AI
 **AI-Powered Document Intelligence Platform**
 
-<div align="center">
-  <img src="./assets/rewind-ai-preview.png" width="90%" alt="Rewind AI Dashboard Preview"/>
-</div>
-
 An intelligent document assistant that allows users to upload documents and ask questions to retrieve relevant information directly from their files.
 
 **✨ Key Features**
@@ -107,10 +103,6 @@ An intelligent document assistant that allows users to upload documents and ask 
 
 ### 🏙️ 02. CivicFix
 **AI-Powered Smart Public Complaint Management System**
-
-<div align="center">
-  <img src="./assets/civicfix-preview.png" width="90%" alt="CivicFix Dashboard Preview"/>
-</div>
 
 A smart civic platform that helps citizens report public problems and connects complaints to the responsible municipal office based on location and jurisdiction.
 
@@ -128,10 +120,6 @@ A smart civic platform that helps citizens report public problems and connects c
 ### 🌦️ 03. Weather Forecast Application
 **Real-Time Weather & Forecast Platform**
 
-<div align="center">
-  <img src="./assets/weather-preview.png" width="90%" alt="Weather Application Preview"/>
-</div>
-
 A responsive web application that provides real-time weather information and forecasts using weather APIs.
 
 **✨ Key Features**
@@ -147,10 +135,6 @@ A responsive web application that provides real-time weather information and for
 ### 🗳️ 04. Online Voting System
 **Digital Election & Voting Platform**
 
-<div align="center">
-  <img src="./assets/voting-preview.png" width="90%" alt="Online Voting System Preview"/>
-</div>
-
 A web application designed to demonstrate digital election workflows, candidate information, and online voting interfaces.
 
 **✨ Key Features**
@@ -165,10 +149,6 @@ A web application designed to demonstrate digital election workflows, candidate 
 
 ### 🌐 05. Personal Portfolio Website
 **Personal Developer Portfolio**
-
-<div align="center">
-  <img src="./assets/portfolio-preview.png" width="90%" alt="Personal Portfolio Preview"/>
-</div>
 
 A personal website showcasing technical skills, featured projects, and development progress through a clean and responsive interface.
 
