@@ -77,23 +77,73 @@ A Computer Science student passionate about software development and creating us
 
 ## 🚀 Featured Projects
 
-### 🌦️ Weather Forecast Application
-A web application for exploring weather conditions and forecasts.
+*Building practical applications with Full Stack Development, AI, and modern web technologies.*
 
-**Technologies:** HTML, CSS, JavaScript, Weather API
+---
+
+### 🧠 Rewind AI — AI-Powered Document Intelligence Platform
+An intelligent document-based AI assistant that enables users to upload documents and ask questions to retrieve relevant information from their content.
+
+**Tech Stack:** React.js, TypeScript, Tailwind CSS, Python, FastAPI, SQLAlchemy
+
+**Highlights:**
+- 📄 Document upload and processing
+- 🤖 Context-aware document question answering
+- 🔍 Relevant information retrieval
+- 🔐 User authentication
+
+### 🏙️ CivicFix — Smart Public Complaint Management System
+An AI-powered civic technology platform designed to streamline public issue reporting and connect complaints with the appropriate municipal offices based on location and jurisdiction.
+
+**Tech Stack:** React.js, TypeScript, Tailwind CSS, Python, FastAPI, PostgreSQL, AI/ML, Leaflet
+
+**Planned Features:**
+- 📍 GPS-based complaint registration
+- 🏢 Location and ward-based office routing
+- 🤖 AI-powered complaint classification
+- 🚨 Smart complaint priority detection
+- 📊 Complaint tracking and analytics
+
+### 🌦️ Weather Forecast Application
+A web application providing real-time weather information and forecasts through weather APIs.
+
+**Tech Stack:** HTML, CSS, JavaScript, Weather API
+
+**Highlights:**
+- 🌤️ Live weather updates
+- 🔎 Location-based weather search
+- 📅 Weather forecasts
+- 📱 Responsive interface
 
 ### 🗳️ Online Voting System
-A web application concept for candidate information and digital voting workflows.
+A web application designed to demonstrate digital election workflows and candidate information management.
 
-**Technologies:** React.js, JavaScript, CSS
+**Tech Stack:** React.js, JavaScript, CSS
+
+**Highlights:**
+- 👥 Candidate information
+- 🗳️ Digital voting interface
+- ⏳ Election countdown
+- 📊 Results interface
 
 ### 🌐 Personal Portfolio Website
-A personal website to showcase skills, projects, and development progress.
+A personal website showcasing technical skills, projects, and development progress.
 
-**Technologies:** HTML, CSS, JavaScript / React
+**Tech Stack:** HTML, CSS, JavaScript, React.js
 
-** MORE PROJECT SOON ...
+**Highlights:**
+- 💻 Responsive design
+- 🛠️ Technical skills showcase
+- 🚀 Featured projects
+- 📬 Contact section
 
+---
+
+### 💡 Always Learning. Always Building.
+
+*Passionate about creating scalable applications, exploring AI-powered solutions, and solving real-world problems through technology.*
+
+**More projects coming soon... 🚀**
 ---
 
 
