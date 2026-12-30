@@ -216,3 +216,15 @@ A personal website showcasing technical skills, featured projects, and developme
 
 </div>
 
+## 💚 GitHub Contribution Calendar
+
+
+
+<div align="center">
+
+<img src="https://gitcolors.vercel.app/api/svg?username=Sneha30507&preset=github&theme=dark&emptyColor=filled" alt="GitHub Contribution Calendar" width="100%"/>
+
+*Every contribution counts! 💚*
+
+</div>
+
