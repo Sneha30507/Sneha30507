@@ -75,75 +75,122 @@ A Computer Science student passionate about software development and creating us
 ---
 
 
+
 ## 🚀 Featured Projects
 
-*Building practical applications with Full Stack Development, AI, and modern web technologies.*
+<div align="center">
+
+*From ideas to applications — building technology that solves real-world problems.*
+
+</div>
 
 ---
 
-### 🧠 Rewind AI — AI-Powered Document Intelligence Platform
-An intelligent document-based AI assistant that enables users to upload documents and ask questions to retrieve relevant information from their content.
+### 🧠 01. Rewind AI
+**AI-Powered Document Intelligence Platform**
 
-**Tech Stack:** React.js, TypeScript, Tailwind CSS, Python, FastAPI, SQLAlchemy
+<div align="center">
+  <img src="./assets/rewind-ai-preview.png" width="90%" alt="Rewind AI Dashboard Preview"/>
+</div>
 
-**Highlights:**
+An intelligent document assistant that allows users to upload documents and ask questions to retrieve relevant information directly from their files.
+
+**✨ Key Features**
 - 📄 Document upload and processing
-- 🤖 Context-aware document question answering
+- 🤖 Context-aware question answering
 - 🔍 Relevant information retrieval
-- 🔐 User authentication
+- 🔐 User authentication and dashboard
 
-### 🏙️ CivicFix — Smart Public Complaint Management System
-An AI-powered civic technology platform designed to streamline public issue reporting and connect complaints with the appropriate municipal offices based on location and jurisdiction.
+**Tech Stack:** React.js · TypeScript · Tailwind CSS · Python · FastAPI · SQLAlchemy
 
-**Tech Stack:** React.js, TypeScript, Tailwind CSS, Python, FastAPI, PostgreSQL, AI/ML, Leaflet
+---
 
-**Planned Features:**
-- 📍 GPS-based complaint registration
+### 🏙️ 02. CivicFix
+**AI-Powered Smart Public Complaint Management System**
+
+<div align="center">
+  <img src="./assets/civicfix-preview.png" width="90%" alt="CivicFix Dashboard Preview"/>
+</div>
+
+A smart civic platform that helps citizens report public problems and connects complaints to the responsible municipal office based on location and jurisdiction.
+
+**✨ Planned Features**
+- 📍 GPS-based complaint reporting
 - 🏢 Location and ward-based office routing
 - 🤖 AI-powered complaint classification
-- 🚨 Smart complaint priority detection
+- 🚨 Smart priority detection
 - 📊 Complaint tracking and analytics
 
-### 🌦️ Weather Forecast Application
-A web application providing real-time weather information and forecasts through weather APIs.
+**Planned Tech Stack:** React.js · TypeScript · Tailwind CSS · Python · FastAPI · PostgreSQL · AI/ML · Leaflet
 
-**Tech Stack:** HTML, CSS, JavaScript, Weather API
+---
 
-**Highlights:**
+### 🌦️ 03. Weather Forecast Application
+**Real-Time Weather & Forecast Platform**
+
+<div align="center">
+  <img src="./assets/weather-preview.png" width="90%" alt="Weather Application Preview"/>
+</div>
+
+A responsive web application that provides real-time weather information and forecasts using weather APIs.
+
+**✨ Key Features**
 - 🌤️ Live weather updates
-- 🔎 Location-based weather search
+- 📍 Location-based weather search
 - 📅 Weather forecasts
-- 📱 Responsive interface
+- 🌍 Interactive weather information
 
-### 🗳️ Online Voting System
-A web application designed to demonstrate digital election workflows and candidate information management.
+**Tech Stack:** HTML · CSS · JavaScript · Weather API
 
-**Tech Stack:** React.js, JavaScript, CSS
+---
 
-**Highlights:**
+### 🗳️ 04. Online Voting System
+**Digital Election & Voting Platform**
+
+<div align="center">
+  <img src="./assets/voting-preview.png" width="90%" alt="Online Voting System Preview"/>
+</div>
+
+A web application designed to demonstrate digital election workflows, candidate information, and online voting interfaces.
+
+**✨ Key Features**
 - 👥 Candidate information
 - 🗳️ Digital voting interface
 - ⏳ Election countdown
-- 📊 Results interface
+- 📊 Election results interface
 
-### 🌐 Personal Portfolio Website
-A personal website showcasing technical skills, projects, and development progress.
-
-**Tech Stack:** HTML, CSS, JavaScript, React.js
-
-**Highlights:**
-- 💻 Responsive design
-- 🛠️ Technical skills showcase
-- 🚀 Featured projects
-- 📬 Contact section
+**Tech Stack:** React.js · JavaScript · CSS
 
 ---
 
-### 💡 Always Learning. Always Building.
+### 🌐 05. Personal Portfolio Website
+**Personal Developer Portfolio**
 
-*Passionate about creating scalable applications, exploring AI-powered solutions, and solving real-world problems through technology.*
+<div align="center">
+  <img src="./assets/portfolio-preview.png" width="90%" alt="Personal Portfolio Preview"/>
+</div>
+
+A personal website showcasing technical skills, featured projects, and development progress through a clean and responsive interface.
+
+**✨ Key Features**
+- 💻 Responsive design
+- 🛠️ Technical skills showcase
+- 🚀 Project gallery
+- 📬 Contact section
+
+**Tech Stack:** HTML · CSS · JavaScript · React.js
+
+---
+
+<div align="center">
+
+### 💜 BUILDING. LEARNING. INNOVATING.
+
+*Turning creative ideas into practical digital experiences.*
 
 **More projects coming soon... 🚀**
+
+</div>
 ---
 
 
