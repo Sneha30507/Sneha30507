@@ -1,30 +1,30 @@
 # 👋 Hi, I'm Sneha
 
-\<div align="center">
+<div align="center">
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:05020D,35:240A45,70:7C3AED,100\:D946EF&height=230&section=header&text=Sneha&fontSize=70&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER&descSize=20&descAlignY=60](https://capsule-render.vercel.app/api?type=waving\&color=0:05020D,35:240A45,70:7C3AED,100\:D946EF\&height=230\&section=header\&text=Sneha\&fontSize=70\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=38\&desc=FULL%20STACK%20DEVELOPER\&descSize=20\&descAlignY=60)"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:05020D,35:240A45,70:7C3AED,100:D946EF&height=230&section=header&text=Sneha&fontSize=70&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER&descSize=20&descAlignY=60"/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2500&pause=800&color=C4B5FD&center=true&vCenter=true&width=650&lines=Building+Scalable+Web+Applications;Turning+Ideas+Into+Real+Projects;Exploring+AI+Powered+Solutions;Code.+Create.+Innovate.+%E2%9C%A8](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=18\&duration=2500\&pause=800\&color=C4B5FD\&center=true\&vCenter=true\&width=650\&lines=Building+Scalable+Web+Applications;Turning+Ideas+Into+Real+Projects;Exploring+AI+Powered+Solutions;Code.+Create.+Innovate.+%E2%9C%A8)" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2500&pause=800&color=C4B5FD&center=true&vCenter=true&width=650&lines=Building+Scalable+Web+Applications;Turning+Ideas+Into+Real+Projects;Exploring+AI+Powered+Solutions;Code.+Create.+Innovate.+%E2%9C%A8" alt="Typing SVG"/>
 
-\<br/>
+<br/>
 
-\<img src="[https://img.shields.io/badge/FULL%20STACK-DEVELOPER-8B5CF6?style=for-the-badge&labelColor=10091D](https://img.shields.io/badge/FULL%20STACK-DEVELOPER-8B5CF6?style=for-the-badge\&labelColor=10091D)"/>
-\<img src="[https://img.shields.io/badge/PROBLEM-SOLVER-D946EF?style=for-the-badge&labelColor=10091D](https://img.shields.io/badge/PROBLEM-SOLVER-D946EF?style=for-the-badge\&labelColor=10091D)"/>
-\<img src="[https://img.shields.io/badge/ALWAYS-LEARNING-A78BFA?style=for-the-badge&labelColor=10091D](https://img.shields.io/badge/ALWAYS-LEARNING-A78BFA?style=for-the-badge\&labelColor=10091D)"/>
+<img src="https://img.shields.io/badge/FULL%20STACK-DEVELOPER-8B5CF6?style=for-the-badge&labelColor=10091D"/>
+<img src="https://img.shields.io/badge/PROBLEM-SOLVER-D946EF?style=for-the-badge&labelColor=10091D"/>
+<img src="https://img.shields.io/badge/ALWAYS-LEARNING-A78BFA?style=for-the-badge&labelColor=10091D"/>
 
-\<br/>\<br/>
+<br/><br/>
 
 *"Building meaningful digital experiences through code, creativity, and continuous learning."*
 
-\</div>
+</div>
 
 ---
 
 ## ✦ ABOUT ME
 
-\<img align="right" width="130" src="[https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)" alt="Coding animation"/>
+<img align="right" width="130" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding animation"/>
 
-Hey! I'm **Sneha** 👋
+Hey, I'm **Sneha** 👋
 
 A Computer Science student passionate about software engineering, full stack development, and building real-world applications.
 
@@ -35,41 +35,41 @@ A Computer Science student passionate about software engineering, full stack dev
 - 🧠 Solving Data Structures and Algorithms problems using C++.
 - 🚀 Interested in AI-powered applications and practical software solutions.
 
-\<br clear="right"/>
+<br clear="right"/>
 
 ---
 
 ## ✦ TECH STACK
 
-\<div align="center">
+<div align="center">
 
 ### ◈ Programming Languages
 
-\<img src="[https://skillicons.dev/icons?i=cpp,js,python&theme=dark](https://skillicons.dev/icons?i=cpp,js,python\&theme=dark)" alt="Programming Languages"/>
+<img src="https://skillicons.dev/icons?i=cpp,js,python&theme=dark" alt="Programming Languages"/>
 
 ### ◈ Frontend Development
 
-\<img src="[https://skillicons.dev/icons?i=html,css,react,tailwind,ts&theme=dark](https://skillicons.dev/icons?i=html,css,react,tailwind,ts\&theme=dark)" alt="Frontend Technologies"/>
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,ts&theme=dark" alt="Frontend Technologies"/>
 
 ### ◈ Backend Development
 
-\<img src="[https://skillicons.dev/icons?i=python,fastapi,nodejs,express&theme=dark](https://skillicons.dev/icons?i=python,fastapi,nodejs,express\&theme=dark)" alt="Backend Technologies"/>
+<img src="https://skillicons.dev/icons?i=python,fastapi,nodejs,express&theme=dark" alt="Backend Technologies"/>
 
 ### ◈ Databases & Developer Tools
 
-\<img src="[https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode\&theme=dark)" alt="Databases and Tools"/>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode&theme=dark" alt="Databases and Tools"/>
 
-\</div>
+</div>
 
 ---
 
 ## 🚀 FEATURED PROJECTS
 
-\<div align="center">
+<div align="center">
 
 *From ideas to applications — building technology that solves real-world problems.*
 
-\</div>
+</div>
 
 ### 🧠 01. Rewind AI
 
@@ -160,7 +160,7 @@ A personal portfolio showcasing technical skills, projects, and software develop
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### 💜 BUILDING. LEARNING. INNOVATING.
 
@@ -168,42 +168,46 @@ A personal portfolio showcasing technical skills, projects, and software develop
 
 **More projects coming soon... 🚀**
 
-\</div>
+</div>
 
 ---
 
 ## 📊 GITHUB STATISTICS
 
-\<div align="center">
+<div align="center">
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Sneha30507&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Sneha30507\&show_icons=true\&theme=midnight-purple\&hide_border=true\&rank_icon=github)" alt="GitHub Statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Sneha30507&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Sneha30507&layout=compact&theme=midnight-purple&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Sneha30507\&layout=compact\&theme=midnight-purple\&hide_border=true)" alt="Top Languages"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sneha30507&layout=compact&theme=midnight-purple&hide_border=true" alt="Top Languages"/>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img width="90%" src="[https://streak-stats.demolab.com?user=Sneha30507&theme=midnight-purple&hide_border=true](https://streak-stats.demolab.com?user=Sneha30507\&theme=midnight-purple\&hide_border=true)" alt="GitHub Contribution Streak"/>
+<img width="90%" src="https://streak-stats.demolab.com?user=Sneha30507&theme=midnight-purple&hide_border=true" alt="GitHub Contribution Streak"/>
 
-\</div>
+</div>
 
 ---
 
 ## 🤝 CONNECT WITH ME
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/Sneha30507](https://github.com/Sneha30507)"> \<img src="[https://img.shields.io/badge/GitHub-Sneha30507-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Sneha30507-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+<a href="https://github.com/Sneha30507">
+<img src="https://img.shields.io/badge/GitHub-Sneha30507-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-\<a href="YOUR_LINKEDIN_PROFILE_URL"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
+<a href="YOUR_LINKEDIN_PROFILE_URL">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### 💜 CODE. CREATE. LEARN. GROW.
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:05020D,35:240A45,70:7C3AED,100\:D946EF&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:05020D,35:240A45,70:7C3AED,100\:D946EF\&height=100\&section=footer)"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:05020D,35:240A45,70:7C3AED,100:D946EF&height=100&section=footer"/>
 
-\</div>
+</div>
